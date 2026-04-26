@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>打地鼠 - Whac-A-Mole</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1 class="title">🔨 打地鼠</h1>
+
+    <div class="scoreboard">
+      <div class="stat">
+        <span class="stat-label">得分</span>
+        <span id="score" class="stat-value">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">时间</span>
+        <span id="timer" class="stat-value">30</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">最高分</span>
+        <span id="highScore" class="stat-value">0</span>
+      </div>
+    </div>
+
+    <div class="grid" id="grid">
+      <div class="hole" data-index="0"><div class="mole"></div></div>
+      <div class="hole" data-index="1"><div class="mole"></div></div>
+      <div class="hole" data-index="2"><div class="mole"></div></div>
+      <div class="hole" data-index="3"><div class="mole"></div></div>
+      <div class="hole" data-index="4"><div class="mole"></div></div>
+      <div class="hole" data-index="5"><div class="mole"></div></div>
+      <div class="hole" data-index="6"><div class="mole"></div></div>
+      <div class="hole" data-index="7"><div class="mole"></div></div>
+      <div class="hole" data-index="8"><div class="mole"></div></div>
+    </div>
+
+    <button id="startBtn" class="start-btn">开始游戏</button>
+  </div>
+
+  <div id="whackEffect" class="whack-effect"></div>
+  <script src="script.js"></script>
+</body>
+</html>
