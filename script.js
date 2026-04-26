@@ -53,6 +53,7 @@
 
     activeTimeout = setTimeout(() => {
       hideMole();
+      spawnNextMole();
     }, duration);
   }
 
